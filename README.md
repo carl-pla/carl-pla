@@ -4,15 +4,16 @@ Duales Studium (Data Science & KI) | Praxispartner: Siemens Karlsruhe
 
 Ich bin dualer Student und angehender Entwickler an der Schnittstelle zwischen Datenwissenschaft, KI-Infrastruktur und praktischer Webentwicklung. Bei **Siemens** lerne ich, wie skalierbare Software-Architekturen entstehen. In meiner Freizeit baue ich eigene Tools und vertiefe mein Informatik-Fundament mit dem **Harvard CS50x Computer Science** Kurs.
 
-Ich bin angehender Junior-Entwickler und bastele gerne an funktionierenden Prototypen von der Datenquelle bis zum Deployment
+Ich bin angehender Junior-Entwickler und bastele gerne an funktionierenden Prototypen – von der Datenquelle bis zum Deployment.
 ---
 
 ## 🛠️ Mein Tech-Stack & Fokus
 
 ### 🟢 Das setze ich in Projekten um:
 *   **Backend & Data:** Python (Pandas, NumPy, Scikit-Learn), FastAPI, SQL
-*   **Frontend:** HTML, CSS, Java/TypeScript und React(Beginner)
-*   **DevOps & Fundament:** Git/GitHub, CI/CD-Pipelines, Docker&Kubernetes (Beginner), C (via CS50x)
+*   **Frontend:** HTML, CSS, JavaScript/TypeScript und React (Beginner)
+*   **DevOps & Fundament:** Git/GitHub, CI/CD-Pipelines, Docker & Kubernetes (Beginner), C (via CS50x)
+*   **Embedded & IoT:** ESP32 (C++/Arduino), MQTT über TLS, Wake-on-LAN, Netzwerkgrundlagen
 
 ---
 
@@ -20,16 +21,16 @@ Ich bin angehender Junior-Entwickler und bastele gerne an funktionierenden Proto
 
 Hier ist eine Übersicht meiner aktuellen Arbeiten:
 
-## Private Projekte 
-### 🧠 Intelligentes RAG-Wissensmanagement Tool (Fullstack-MVP)
-*   **Worum geht's?** Mein Hauptprojekt. Ein KI-gestütztes System zur intelligenten Dokumentensuche mittels Retrieval-Augmented Generation (RAG). Das Projekt bleibt auf MVP-Level, da es um die reine Konzeption ging. Es besitzt ein ähnliches Design wie die Spotlight-Suche bei Apple.
-*   **Tech-Stack:** Python, LLM via Ollama, Qdrant Vector-DB, React/Web-Frontend -> minimalistisch
-*   **Status:** MVP entwickelt, zunächst keine Weiterentiwcklung vorgesehen
-*   **Repo:** https://github.com/carl-pla/mvp1.git
+## Private Projekte
+### 🔌 ESP32 Remote Wake Gateway
+*   **Worum geht's?** Ein günstiger ESP32, der meinen Heim-PC per Wake-on-LAN aus der Ferne startet – auch hinter CGNAT, ohne Portfreigaben. Der ESP32 hält eine ausgehende MQTT-Verbindung (TLS) zu einem Broker, validiert eingehende Wake-Befehle, sendet das Magic Packet ins lokale Netz und prüft anschließend die Erreichbarkeit des Ziel-PCs. Status und Diagnosedaten werden als strukturierte Telemetrie zurückgemeldet.
+*   **Tech-Stack:** C++ (ESP32/Arduino), MQTT über TLS (EMQX Cloud), UDP/Wake-on-LAN, JSON-Telemetrie
+*   **Status:** 🚧 In Arbeit – erste MQTT- und Wake-Tests erfolgreich, Stabilitäts- und Zuverlässigkeitstests laufen
+*   **Repo:** https://github.com/carl-pla/Esp32-WoL-ReliabilityTesting
 
 ## DevOps und Netzwerktechnik 
-### 📈 Kahoot ähnliche App zur OpenSource Nutzung 
-*   **Worum geht's?** Nachbau des Bildungsspieles "Kahoot" nur ohne Lizenz und OpenSource Verfügbarkeit. Microservice-Architektur, die auf Hetzner Server läuft und Multiplayer-Modi unterstützt.
+### 🎮 Kahoot-ähnliche Quiz-App zur OpenSource Nutzung 
+*   **Worum geht's?** Ein an Kahoot angelehntes Quiz-Lernspiel – lizenzfrei und Open Source verfügbar. Microservice-Architektur, die auf Hetzner Server läuft und Multiplayer-Modi unterstützt.
 *   **Tech-Stack:** Python, Docker, Kubernetes, Javascript 
 *   **Status:** Uni-Projekt, bereits eingereicht (2.Semester)
 *   **Repo:** https://github.com/Max-Christoph/QuizWebApp.git
@@ -46,12 +47,12 @@ Hier ist eine Übersicht meiner aktuellen Arbeiten:
 *   **Worum geht's?** Ein praktischer Tracker gegen Lebensmittelverschwendung. Der Fokus lag hier bewusst nicht auf einer bunten UI, sondern auf sauberem Software-Engineering: Robustes Error-Handling, Edge-Case-Abfangung und ein sauberes CLI-User-Interface.
 *   **Tech-Stack:** Python (CLI-Libraries), Simples CLI-Handling
 *   **Status:** Uni-Projekt, bereits eingereicht (1.Semester)
-*   **Repo:** https://github.com/carl-pla/Grund.-Programmierung.git
+*   **Repo:** https://github.com/carl-pla/projekt_food_waste
 
 
 ## Data Science 
-### 🍷eCommerce-Datensatz: Analyse & Machine Learning
-*   **Worum geht's?** Nach der explorativen Datenanalyse kommt hier die Prädiktive Datenanalyse. Hier wurden 14-ML-Modelle trainiert auf verschiedenen Hyperparametern, um möglichst hohe Klassifkationsgenauigkeiten zu erhalten.
+### 🛒 eCommerce-Datensatz: Analyse & Machine Learning
+*   **Worum geht's?** Nach der explorativen Datenanalyse kommt hier die prädiktive Datenanalyse. Es wurden 14 ML-Modelle mit verschiedenen Hyperparametern trainiert, um möglichst hohe Klassifikationsgenauigkeiten zu erhalten.
 *   **Tech-Stack:** Python, Pandas, NumPy, Scikit-learn
 *   **Status:** Uni-Projekt, bereits eingereicht (2.Semester)
 *   **Repo:** https://github.com/D00mf1st/DataScieneKISemester2.git
