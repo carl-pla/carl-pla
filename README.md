@@ -13,6 +13,7 @@ Ich bin angehender Junior-Entwickler und bastele gerne an funktionierenden Proto
 *   **Backend & Data:** Python (Pandas, NumPy, Scikit-Learn), FastAPI, SQL
 *   **Frontend:** HTML, CSS, JavaScript/TypeScript und React (Beginner)
 *   **DevOps & Fundament:** Git/GitHub, CI/CD-Pipelines, Docker & Kubernetes (Beginner), C (via CS50x)
+*   **KI-Agents:** Agents & Skills, MCP-Konnektoren, LLM-Workflows
 *   **Embedded & IoT:** ESP32 (C++/Arduino), MQTT über TLS, Wake-on-LAN, Netzwerkgrundlagen
 
 ---
@@ -22,6 +23,12 @@ Ich bin angehender Junior-Entwickler und bastele gerne an funktionierenden Proto
 Hier ist eine Übersicht meiner aktuellen Arbeiten:
 
 ## Private Projekte
+### 🧠 gen_stack – Second Brain Setup nach der PARA-Methode
+*   **Worum geht's?** Ein Plugin, mit dem sich jeder Nutzer sein eigenes „Second Brain“ nach der PARA-Methode (Projects, Areas, Resources, Archive) aufsetzen kann. Ein geführtes Setup geht den Prozess einmal gemeinsam mit dem Nutzer durch. Die Logik bleibt dauerhaft erhalten: Agents und Skills, z. B. für das Einsortieren der Inbox. Ausgeliefert wird das Plugin ohne persönliche Daten, jeder Nutzer füllt es mit seinen eigenen Inhalten. Für die Anbindung externer Tools werden MCP-Konnektoren mitgeliefert.
+*   **Tech-Stack:** KI-Agents & Skills, MCP-Konnektoren (Model Context Protocol), geführter Setup-Prozess
+*   **Status:** 🚧 In Arbeit – Veröffentlichung als Plugin geplant
+*   **Repo:** folgt (`gen_stack`)
+
 ### 🔌 ESP32 Remote Wake Gateway
 *   **Worum geht's?** Ein günstiger ESP32, der meinen Heim-PC per Wake-on-LAN aus der Ferne startet – auch hinter CGNAT, ohne Portfreigaben. Der ESP32 hält eine ausgehende MQTT-Verbindung (TLS) zu einem Broker, validiert eingehende Wake-Befehle, sendet das Magic Packet ins lokale Netz und prüft anschließend die Erreichbarkeit des Ziel-PCs. Status und Diagnosedaten werden als strukturierte Telemetrie zurückgemeldet.
 *   **Tech-Stack:** C++ (ESP32/Arduino), MQTT über TLS (EMQX Cloud), UDP/Wake-on-LAN, JSON-Telemetrie
